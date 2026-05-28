@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #09061f;
+  --card: #161033;
+  --gold: #ffd34d;
+  --cyan: #32f4ff;
+  --hot: #ff2f8b;
+}
+
+body {
+  background: radial-gradient(circle at top, #2d1f6c 0%, var(--bg) 45%);
+  color: white;
+  font-family: Inter, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.game-card {
+  background: linear-gradient(155deg, #1b1240, #0d0a24);
+  border: 2px solid #352773;
+  border-radius: 1rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.money {
+  color: var(--gold);
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(255, 211, 77, 0.35);
+}
+
+.pulse {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
