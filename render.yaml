@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: mogul-jeopardy
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production

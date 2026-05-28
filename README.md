@@ -39,3 +39,20 @@ All game content lives in one file:
 npm run build
 npm start
 ```
+
+## Deploy on Render
+
+1. Push this repo to GitHub (already at `kyria56/mogul-jeopardy`).
+2. Go to [render.com](https://render.com) → **New +** → **Blueprint** (or **Web Service**).
+3. Connect GitHub and select `mogul-jeopardy`.
+4. If using **Blueprint**, Render reads `render.yaml` automatically.
+5. If using **Web Service** manually:
+   - **Build Command:** `npm install --include=dev && npm run build`
+   - **Start Command:** `npm start`
+   - **Instance type:** Free (or paid for always-on)
+6. Deploy. When live, open:
+   - `https://YOUR-SERVICE.onrender.com/admin`
+   - `https://YOUR-SERVICE.onrender.com/host`
+   - `https://YOUR-SERVICE.onrender.com/player`
+
+Phones and laptops use the same Render URL (not `localhost`).
